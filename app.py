@@ -1,2 +1,2 @@
 #programa ejemplo
-print("hola desde git en terminal ")
+print("Hola desde Git en terminal ")
